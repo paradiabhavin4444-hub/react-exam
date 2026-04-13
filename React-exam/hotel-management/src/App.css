@@ -1,0 +1,54 @@
+/* Basic CSS for Beginner Hotel App */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  padding: 20px;
+}
+
+/* Simple Navbar */
+.navbar {
+  background-color: blue !important;
+  color: white;
+  padding: 10px;
+}
+
+.navbar a {
+  color: white !important;
+  margin-right: 15px;
+  text-decoration: none;
+}
+
+/* Card Style */
+.card {
+  border: 1px solid black;
+  margin-bottom: 20px;
+  background-color: white;
+  padding: 15px;
+}
+
+.btn {
+  margin: 5px;
+  padding: 10px 20px;
+}
+
+.room-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+h1, h2 {
+  color: darkblue;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: lightgrey;
+  margin-top: 50px;
+}
